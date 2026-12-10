@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/nexus_bg_base">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/settings"
+            android:textColor="@color/nexus_text_primary"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Head Tracking -->
+        <TextView style="@style/SectionHeader" android:text="@string/head_tracking" />
+        <LinearLayout style="@style/GlassPanel">
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/headTrackingSwitch"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/head_tracking"
+                android:textColor="@color/nexus_text_primary" />
+
+            <TextView style="@style/RowLabel" android:text="@string/sensitivity" />
+            <SeekBar android:id="@+id/sensitivitySeekBar" style="@style/RowSeekBar" android:max="150" />
+
+            <TextView style="@style/RowLabel" android:text="@string/smoothing" />
+            <SeekBar android:id="@+id/smoothingSeekBar" style="@style/RowSeekBar" android:max="90" />
+
+            <Button
+                android:id="@+id/recenterInfoButton"
+                style="@style/GhostButton"
+                android:text="@string/recenter" />
+        </LinearLayout>
+
+        <!-- Gyroscope / Pointer -->
+        <TextView style="@style/SectionHeader" android:text="@string/gyroscope_pointer" />
+        <LinearLayout style="@style/GlassPanel">
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/pointerSwitch"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/gyroscope_pointer"
+                android:textColor="@color/nexus_text_primary" />
+
+            <TextView style="@style/RowLabel" android:text="@string/pointer_size" />
+            <SeekBar android:id="@+id/pointerSizeSeekBar" style="@style/RowSeekBar" android:max="40" />
+
+            <TextView style="@style/RowLabel" android:text="@string/selection_delay" />
+            <SeekBar android:id="@+id/selectionDelaySeekBar" style="@style/RowSeekBar" android:max="3000" />
+        </LinearLayout>
+
+        <!-- Display -->
+        <TextView style="@style/SectionHeader" android:text="@string/display" />
+        <LinearLayout style="@style/GlassPanel">
+            <TextView style="@style/RowLabel" android:text="@string/ipd" />
+            <SeekBar android:id="@+id/ipdSeekBar" style="@style/RowSeekBar" android:max="100" />
+
+            <TextView style="@style/RowLabel" android:text="@string/fov" />
+            <SeekBar android:id="@+id/fovSeekBar" style="@style/RowSeekBar" android:max="100" />
+
+            <TextView style="@style/RowLabel" android:text="@string/lens_distortion" />
+            <SeekBar android:id="@+id/distortionSeekBar" style="@style/RowSeekBar" android:max="100" />
+
+            <TextView style="@style/RowLabel" android:text="@string/brightness" />
+            <SeekBar android:id="@+id/brightnessSeekBar" style="@style/RowSeekBar" android:max="100" />
+
+            <TextView style="@style/RowLabel" android:text="@string/render_quality" />
+            <SeekBar android:id="@+id/renderQualitySeekBar" style="@style/RowSeekBar" android:max="100" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

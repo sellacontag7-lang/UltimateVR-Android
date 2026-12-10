@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple VR-headset glyph: rounded rect body + two lens circles -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M24,46 L84,46 A10,10 0 0,1 94,56 L94,62 A14,14 0 0,1 80,76 L68,76 A8,8 0 0,1 61,72 L58,66 A4,4 0 0,0 50,66 L47,72 A8,8 0 0,1 40,76 L28,76 A14,14 0 0,1 14,62 L14,56 A10,10 0 0,1 24,46 Z" />
+    <path android:fillColor="#0A0E17" android:pathData="M29,53 a8,8 0 1,0 0.1,0 Z" />
+    <path android:fillColor="#0A0E17" android:pathData="M79,53 a8,8 0 1,0 0.1,0 Z" />
+</vector>

@@ -1,4 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Ultimate VR OS</string>
+    <string name="app_name">NEXUS VR</string>
+    <string name="enter_vr">ENTER VR</string>
+    <string name="tracking_ok">Tracking: Active</string>
+    <string name="tracking_unavailable">Tracking: Sensor unavailable</string>
+    <string name="recenter">Recenter</string>
+    <string name="settings">Settings</string>
+    <string name="environment">Environment</string>
+    <string name="import_360_photo">Import 360° Photo</string>
+    <string name="head_tracking">Head Tracking</string>
+    <string name="gyroscope_pointer">Gyroscope &amp; Pointer</string>
+    <string name="display">Display</string>
+    <string name="ipd">Interpupillary Distance (IPD)</string>
+    <string name="fov">Field of View</string>
+    <string name="sensitivity">Sensitivity</string>
+    <string name="smoothing">Smoothing</string>
+    <string name="pointer_size">Pointer Size</string>
+    <string name="selection_delay">Selection Delay</string>
+    <string name="lens_distortion">Lens Distortion Strength</string>
+    <string name="brightness">Brightness</string>
+    <string name="render_quality">Render Quality</string>
 </resources>

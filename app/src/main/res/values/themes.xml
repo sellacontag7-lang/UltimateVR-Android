@@ -1,8 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <style name="Theme.UltimateVR" parent="android:Theme.Material.NoActionBar">
-        <item name="android:windowBackground">#07090E</item>
-        <item name="android:statusBarColor">#07090E</item>
-        <item name="android:navigationBarColor">#07090E</item>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.NexusVR" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/nexus_accent_cyan</item>
+        <item name="colorSecondary">@color/nexus_accent_violet</item>
+        <item name="android:windowBackground">@color/nexus_bg_base</item>
+        <item name="android:statusBarColor">@color/nexus_bg_base</item>
+        <item name="android:navigationBarColor">@color/nexus_bg_base</item>
+        <item name="android:textColorPrimary">@color/nexus_text_primary</item>
+        <item name="android:textColorSecondary">@color/nexus_text_secondary</item>
     </style>
+
+    <style name="Theme.NexusVR.VRFullscreen" parent="Theme.NexusVR">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowLayoutInDisplayCutoutMode" tools:targetApi="p">shortEdges</item>
+    </style>
+
 </resources>
