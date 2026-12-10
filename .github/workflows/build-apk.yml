@@ -43,8 +43,10 @@ jobs:
       - name: Accept Android SDK licenses
         shell: bash
         run: |
-          yes | "$SDKMANAGER" --sdk_root="$ANDROID_HOME" --licenses
-
+          set +o pipefail
+          yes | sdkmanager --licenses
+          status=${PIPESTATUS[1]}
+          exit "$status"
       - name: Install Android SDK packages
         run: |
           "$SDKMANAGER" --sdk_root="$ANDROID_HOME" --install "platforms;android-34" "build-tools;34.0.0"
